@@ -1,6 +1,6 @@
 {
   "type": "micro",
-  "wake_word": "hey andrew",
+  "wake_word": "hey_andrew",
   "author": "User",
   "website": "",
   "model": "hey_andrew_20261128_2.tflite",
