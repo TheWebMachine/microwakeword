@@ -1,0 +1,18 @@
+{
+  "type": "openwakeword",
+  "wake_word": "hey andrew",
+  "author": "User",
+  "website": "",
+  "model": "hey_andrew_20261128-2.tflite",
+  "trained_languages": [
+    "en"
+  ],
+  "version": 3,
+  "openwakeword": {
+    "probability_cutoff": 0.5,
+    "sliding_window_size": 4,
+    "feature_step_size": 20,
+    "tensor_arena_size": 30000,
+    "minimum_esphome_version": "2023.7"
+  }
+}
