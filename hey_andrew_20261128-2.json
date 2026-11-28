@@ -3,7 +3,7 @@
   "wake_word": "hey andrew",
   "author": "User",
   "website": "",
-  "model": "hey_andrew_20261128-2.tflite",
+  "model": "hey_andrew_20261128_2.tflite",
   "trained_languages": [
     "en"
   ],
