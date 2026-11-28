@@ -3,7 +3,7 @@
   "wake_word": "hey_andrew",
   "author": "master phooey",
   "website": "https://github.com/MasterPhooey/MicroWakeWord-Trainer-Docker",
-  "model": "hey_andrew_20261128_2.tflite",
+  "model": "https://github.com/TheWebMachine/microwakeword/raw/refs/heads/main/hey_andrew_20261128_2.tflite",
   "trained_languages": [
     "en"
   ],
