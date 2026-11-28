@@ -7,7 +7,7 @@
   "trained_languages": [
     "en"
   ],
-  "version": 3,
+  "version": 2.0,
   "openwakeword": {
     "probability_cutoff": 0.5,
     "sliding_window_size": 4,
