@@ -1,5 +1,5 @@
 {
-  "type": "openwakeword",
+  "type": "micro",
   "wake_word": "hey andrew",
   "author": "User",
   "website": "",
@@ -8,7 +8,7 @@
     "en"
   ],
   "version": 2.0,
-  "openwakeword": {
+  "micro": {
     "probability_cutoff": 0.5,
     "sliding_window_size": 4,
     "feature_step_size": 20,
